@@ -1,0 +1,11 @@
+### test alerts endpoint
+
+GET https://api.weather.gov/alerts/active?area=CA
+
+### test points endpoint
+
+GET https://api.weather.gov/points/34.0499998,-118.249999
+
+### test forecast endpoint
+
+GET https://api.weather.gov/gridpoints/LOX/155,45/forecast
